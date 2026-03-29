@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+body{
+    background: #f5efe6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 1rem;
+    font-family: sans-serif;;
+    
+}
+
+.container{
+    background: #fff;
+    border-radius: 1rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    width: 100%;
+    max-width: 600px;
+    overflow: hidden;
+    position: relative;
+}
+
+.screen{
+    display: none;
+    padding: 2rem;
+    text-align: center;
+}
+
+.screen.active{
+    display: block;
+}
+
+#start-screen h1{
+    color: #FF7F50;
+    margin-bottom: 20px;
+    font-size: 45px;
+}
+
+#question-text{
+    color:black;
+    font-size: 25px;
+    margin-bottom: 1rem;
+    line-height: 1.5rem;
+
+}
+
+.quiz-info{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    color:darkgray;
+}
+
+.answers-containers{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 25px;
+}
+
+.answer-btn{
+    background-color: #f2dab6;
+    color:black;
+    border: 2px solid #eabdea;
+    transition: all 0.3s ease;
+}
+
+.answer-btn:hover{
+    background-color: #d3b271;
+    border: 2px solid #eadbc8;;
+
+}
+
+.answer-btn.correct{
+    background-color: #eacb8c;
+    color: #78f0c8;
+    border: 2px solid #bbf0de;
+}
+.answer-btn.incorrect{
+    background-color: #f8d7da;
+    color: #ef5e6d;
+    border: 2px solid #f29fa7;
+}
+
+.progress-bar {
+    height: 8px;
+    background-color: #fff;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.progress{
+    height: 100%;
+    background-color: #FF7F50;
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+#result-screen h1{
+    color:#FF7F50;
+    margin-bottom : 30px;
+}
+
+.result-info{
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.result-info p{
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+#result-message{
+    font-size: 20px;
+    color: #FF7F50;
+    font-weight: bold;
+
+}
+
+button{
+    background-color: #FF7F50;
+    color:#f5efe6;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 10px;
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+button:hover{
+    background-color: #f8926d;
+   
+}
